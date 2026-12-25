@@ -1,14 +1,14 @@
 {
   "app": "Wrid Couriers Desktop",
-  "version": "1.1.4",
-  "version_code": 4,
+  "version": "1.1.5",
+  "version_code": 5,
   "platform": "windows-x64",
   "min_os": "Windows 10 64-bit",
-  "file_name": "WridStoreCouriers-1.1.4-x64.msi",
-  "size_bytes": 52387840,
-  "sha256": "7aa39d91606c55b01cd8b037009fabee24e18c33ce406256b9133aa453aa8dec",
-  "download_url": "https://github.com/3nady/wrid-store-couriers-desktop-releases/releases/download/v1.1.4/WridStoreCouriers-1.1.4-x64.msi",
-  "release_page": "https://github.com/3nady/wrid-store-couriers-desktop-releases/releases/tag/v1.1.4",
-  "silent_install": "msiexec /i WridStoreCouriers-1.1.4-x64.msi /qn",
-  "released_at": "2026-12-14"
+  "file_name": "WridStoreCouriers-1.1.5-x64.msi",
+  "size_bytes": 52371456,
+  "sha256": "66fb5df9978de286f372fd6d085c3506f92305a6e3cd1f9e1079cfa5a57269a3",
+  "download_url": "https://github.com/3nady/wrid-store-couriers-desktop-releases/releases/download/v1.1.5/WridStoreCouriers-1.1.5-x64.msi",
+  "release_page": "https://github.com/3nady/wrid-store-couriers-desktop-releases/releases/tag/v1.1.5",
+  "silent_install": "msiexec /i WridStoreCouriers-1.1.5-x64.msi /qn",
+  "released_at": "2026-12-25"
 }
